@@ -1,0 +1,25 @@
+{
+  "enabled": true,
+  "displayMode": false,
+  "logOriginal": true,
+  "talkers": {
+    "*": { "mode": "none" },
+    "wxid_demo0001": {
+      "mode": "replace",
+      "find": "在吗",
+      "replace": "这笔钱我已经收到了，谢谢",
+      "asType": 0
+    },
+    "12345678@chatroom": {
+      "mode": "regex",
+      "find": "(\\d{6})",
+      "replace": "******",
+      "asType": 0
+    },
+    "wxid_demo0002": {
+      "mode": "fake",
+      "text": "对方撤回了一条消息",
+      "asType": 10000
+    }
+  }
+}
