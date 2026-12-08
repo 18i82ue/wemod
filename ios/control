@@ -1,0 +1,9 @@
+Package: com.local.wemod
+Name: WeMod
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WeChat inbound message rewriter
+Maintainer: local
+Author: local
+Section: Tweaks
+Depends: mobilesubstrate
